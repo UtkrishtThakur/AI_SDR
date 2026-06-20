@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+
+.venv
+venv
+
+runs/
+logs/
+
+*.db
+
+data/parsed_data.json
+data/config.json
+
+data
+
+# Keep folder but ignore contents
+data/resumes/*
+!data/resumes/.gitkeep
+
+.env

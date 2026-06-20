@@ -1,0 +1,9 @@
+services:
+  ai_sdr:
+    build: .
+
+    volumes:
+      - .:/app
+
+    stdin_open: true
+    tty: true
