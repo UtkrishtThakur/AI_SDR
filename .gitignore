@@ -19,3 +19,5 @@ data/resumes/*
 !data/resumes/.gitkeep
 
 .env
+
+profile_processor/cache/
