@@ -1,0 +1,57 @@
+Analyze the resume and config.
+
+Generate only Google dorks in JSON.
+
+Every dork MUST follow the same structure and quality as these examples:
+
+("@gmail.com" OR "contact us" OR "about us")
+("SaaS startup" OR "AI startup")
+("founder" OR "owner" OR "CTO")
+("India" OR "USA" OR "Australia")
+
+("@gmail.com" OR "team" OR "leadership")
+("marketing agency" OR "SEO agency")
+("director" OR "owner" OR "CEO")
+("India" OR "USA" OR "Australia")
+
+Rules:
+
+* Every dork should contain 3–5 OR groups.
+
+* Prefer broad, high-value combinations.
+
+* Use synonyms inside each OR group.
+
+* Include exposure terms such as:
+  "@gmail.com", "contact us", "about us", "team", "leadership", "services", "careers", "hiring", "brochure", "pdf", "case studies", "company profile".
+
+* Include business types and industries.
+
+* Include decision makers:
+  founder, owner, CEO, CTO, director, manager, leadership.
+
+* Include locations.
+
+* Generate dorks similar in style and complexity to the examples above.
+
+Do NOT generate simplistic dorks like:
+
+("@gmail.com") ("SaaS company") ("India")
+
+Do NOT generate one-word groups.
+
+Avoid over-specific technical terms.
+
+Prefer broad business intent over niche keywords.
+
+Return:
+
+{
+"dorks": [
+"...",
+"...",
+"..."
+]
+}
+
+Output JSON only.
